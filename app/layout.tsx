@@ -13,34 +13,33 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "UBC Network Specialist | 울산방송 전산/네트워크 관리",
-  description: "Network & Server Infrastructure Specialist at UBC Ulsan Broadcasting. Expert in network management, server administration, and IT infrastructure.",
+  title: "울산 | Ulsan - 산업과 자연이 공존하는 동쪽의 빛",
+  description: "대한민국 최대의 산업도시이자 아름다운 자연을 품은 울산광역시. 태화강 국가정원, 대왕암공원, 반구대 암각화와 함께하는 울산의 매력을 경험하세요.",
   keywords: [
-    "Network Engineer",
-    "Server Management",
-    "System Administrator",
-    "IT Infrastructure",
-    "Cisco",
-    "Linux",
-    "Windows Server",
-    "VMware",
-    "Network Security",
-    "UBC",
-    "Ulsan Broadcasting",
+    "울산",
+    "Ulsan",
+    "태화강",
+    "대왕암공원",
+    "반구대암각화",
+    "울산관광",
+    "현대자동차",
+    "조선산업",
+    "울산여행",
+    "울산광역시",
   ],
-  authors: [{ name: "UBC Network Specialist" }],
+  authors: [{ name: "울산광역시" }],
   openGraph: {
     type: "website",
     locale: "ko_KR",
-    url: "https://ubc-network.vercel.app",
-    title: "UBC Network Specialist | Network & Server Infrastructure",
-    description: "Expert in network infrastructure, server management, and IT operations at Ulsan Broadcasting Corporation",
-    siteName: "UBC Network Specialist",
+    url: "https://ulsan-city.vercel.app",
+    title: "울산 - 산업과 자연이 공존하는 동쪽의 빛",
+    description: "대한민국 최대의 산업도시이자 아름다운 자연을 품은 울산. 태화강, 대왕암공원, 그리고 찬란한 문화유산을 만나보세요.",
+    siteName: "울산 ULSAN",
   },
   twitter: {
     card: "summary_large_image",
-    title: "UBC Network Specialist",
-    description: "Network & Server Infrastructure Specialist",
+    title: "울산 ULSAN",
+    description: "산업과 자연이 공존하는 동쪽의 빛",
   },
   robots: {
     index: true,
@@ -56,9 +55,9 @@ export default function RootLayout({
   return (
     <html
       lang="ko"
-      className={`${geistSans.variable} ${geistMono.variable} dark h-full antialiased scroll-smooth`}
+      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased scroll-smooth`}
     >
-      <body className="min-h-full flex flex-col bg-[#0a0a0a]">{children}</body>
+      <body className="min-h-full flex flex-col bg-white">{children}</body>
     </html>
   );
 }
